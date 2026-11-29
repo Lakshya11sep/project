@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - Brandstore Pro</title>
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Style CSS (Navbar & Footer styles) -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Shop Page Specific CSS -->
+    <link rel="stylesheet" href="shop.css">
+</head>
+
+<body class="p-0 m-0">
+
+    <!-- Top Header Area with Home Page Navbar -->
+    <header class="shop-header-wrapper position-relative">
+        <!-- Shop Page Navbar (White Theme) -->
+        <nav class="navbar navbar-expand-lg w-100 z-3 bg-white shop-navbar">
+            <div class="container-fluid px-4 px-lg-5">
+                <!-- Logo -->
+                <a class="navbar-brand d-flex align-items-center" href="index.html" style="margin-left: -10px; margin-top: -3px;padding-bottom: 19px;padding-top: 17px;">
+                    <img src="image/logo-black.png" alt="Brandstore Logo" height="53">
+                </a>
+
+                <!-- Mobile Toggle -->
+                <button class="navbar-toggler border-0 shadow-none text-dark" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav">
+                    <i class="fa-solid fa-bars fs-3"></i>
+                </button>
+
+                <!-- Nav Links & Cart -->
+                <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                    <ul class="navbar-nav align-items-center me-lg-2 custom-nav-gap">
+                        <li class="nav-item"><a class="nav-link text-dark custom-nav-link" style="font-size: 14.5px; font-weight: 500;" href="index.html">HOME</a></li>
+                        <li class="nav-item"><a class="nav-link text-dark custom-nav-link active" style="font-size: 14.5px; font-weight: 500;" href="shop.html">SHOP</a></li>
+                        <li class="nav-item"><a class="nav-link text-dark custom-nav-link" style="font-size: 14.5px; font-weight: 500;" href="lookbook.html">LOOKBOOK</a></li>
+                        <li class="nav-item"><a class="nav-link text-dark custom-nav-link" style="font-size: 14.5px; font-weight: 500;" href="about.html">ABOUT US</a></li>
+                        <li class="nav-item"><a class="nav-link text-dark custom-nav-link" style="font-size: 14.5px; font-weight: 500;" href="contact.html">CONTACT US</a></li>
+                    </ul>
+                    <!-- Cart Bag Icon -->
+                    <a href="cart.html"
+                        class="text-dark text-decoration-none position-relative d-flex align-items-center mt-3 mt-lg-0" style="margin-left: 10px;">
+                        <svg class="cart-bag-icon" width="24" height="24" fill="currentColor" viewBox="826 826 140 140"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M960.758,934.509l2.632,23.541c0.15,1.403-0.25,2.657-1.203,3.761c-0.953,1.053-2.156,1.579-3.61,1.579H833.424 c-1.454,0-2.657-0.526-3.61-1.579c-0.952-1.104-1.354-2.357-1.203-3.761l2.632-23.541H960.758z M953.763,871.405l6.468,58.29H831.77 l6.468-58.29c0.15-1.203,0.677-2.218,1.58-3.045c0.903-0.827,1.981-1.241,3.234-1.241h19.254v9.627c0,2.658,0.94,4.927,2.82,6.807 s4.149,2.82,6.807,2.82c2.658,0,4.926-0.94,6.807-2.82s2.821-4.149,2.821-6.807v-9.627h28.882v9.627 c0,2.658,0.939,4.927,2.819,6.807c1.881,1.88,4.149,2.82,6.807,2.82s4.927-0.94,6.808-2.82c1.879-1.88,2.82-4.149,2.82-6.807v-9.627 h19.253c1.255,0,2.332,0.414,3.235,1.241C953.086,869.187,953.612,870.202,953.763,871.405z M924.881,857.492v19.254 c0,1.304-0.476,2.432-1.429,3.385s-2.08,1.429-3.385,1.429c-1.303,0-2.432-0.477-3.384-1.429c-0.953-0.953-1.43-2.081-1.43-3.385 v-19.254c0-5.315-1.881-9.853-5.641-13.613c-3.76-3.761-8.298-5.641-13.613-5.641s-9.853,1.88-13.613,5.641 c-3.761,3.76-5.641,8.298-5.641,13.613v19.254c0,1.304-0.476,2.432-1.429,3.385c-0.953,0.953-2.081,1.429-3.385,1.429 c-1.303,0-2.432-0.477-3.384-1.429c-0.953-0.953-1.429-2.081-1.429-3.385v-19.254c0-7.973,2.821-14.779,8.461-20.42 c5.641-5.641,12.448-8.461,20.42-8.461c7.973,0,14.779,2.82,20.42,8.461C922.062,842.712,924.881,849.519,924.881,857.492z" />
+                        </svg>
+                        <span class="cart-count bg-dark text-white" style="border: 2px solid white;">1</span>
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Shop Section using Bootstrap layout -->
+    <main class="py-4 bg-light" style="min-height: 80vh;">
+        <!-- White box container matching the screenshot -->
+        <div class="container bg-white p-4 p-lg-4 shadow-sm" style="margin-left: 7rem; margin-right: 7rem; max-width: calc(100% - 14rem); margin-top: 2rem;">
+            
+
+            <!-- Shop Title (Left Aligned, pure Bootstrap) -->
+            <div class="mb-4 mt-1">
+                <h1 class="display-3 text-dark" style="font-weight: 400; font-size: 4.5rem; padding-left: 70px; padding-top: 70px;padding-bottom: 10px;">Shop</h1>
+            </div>
+
+            <!-- Shop Toolbar -->
+            <div class="shop-toolbar mb-4">
+                <div class="d-flex flex-wrap justify-content-between align-items-center gap-3">
+                    <div class="d-flex align-items-center gap-3">
+                        <button id="shopFilterBtn"
+                            class="btn btn-dark rounded-0 px-4 py-2 text-uppercase border-0 shadow-none d-flex align-items-center gap-2"
+                            type="button"
+                            style="font-size: 14px; font-weight: 500; letter-spacing: 1px; opacity: 0.85;">
+                            <i class="fa-solid fa-bars"></i>
+                            <span>FILTER</span>
+                        </button>
+                        <p id="shopResultCount" class="shop-result-count">Showing 1–18 of 12 results</p>
+                    </div>
+
+                    <div class="shop-toolbar-right">
+                        <select id="shopSortSelect" class="shop-sort-select" aria-label="Sort products">
+                            <option value="menu_order" selected>Default sorting</option>
+                            <option value="price">Sort by price: low to high</option>
+                            <option value="price-desc">Sort by price: high to low</option>
+                        </select>
+
+                        <div class="view-switcher">
+                            <button id="gridViewBtn" class="view-btn active" title="Grid View" type="button">
+                                <i class="fa-solid fa-table-cells-large"></i>
+                            </button>
+                            <button id="listViewBtn" class="view-btn" title="List View" type="button">
+                                <i class="fa-solid fa-list"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Products Grid - Rendered by shop.js from data.json -->
+                <div id="shopProductGrid" class="row g-4 shop-product-grid"></div>
+
+             
+
+            </div>
+    </main>
+
+    <!-- Off-Canvas Filter Drawer (Slides from Left) -->
+    <div id="shopFilterBackdrop" class="offcanvas-backdrop-custom"></div>
+    <aside id="shopFilterDrawer" class="shop-offcanvas-drawer" aria-label="Product Filters">
+        <div class="drawer-header">
+            <h5 class="drawer-title">Filters</h5>
+            <button id="closeDrawerBtn" class="drawer-close-btn" type="button"
+                aria-label="Close Filter Drawer">&times;</button>
+        </div>
+        <div class="drawer-body">
+            <!-- Search Widget -->
+            <div class="filter-widget">
+                <h6 class="filter-widget-title">Search Products</h6>
+                <div class="search-widget-box">
+                    <input type="text" id="shopSearchInput" class="search-widget-input"
+                        placeholder="Search products...">
+                    <i class="fa-solid fa-magnifying-glass search-widget-icon"></i>
+                </div>
+            </div>
+
+            <!-- Price Filter -->
+            <div class="filter-widget">
+                <h6 class="filter-widget-title">Filter by Price</h6>
+                <div class="price-slider-container">
+                    <input type="range" id="priceRangeSlider" class="price-range-slider" min="10" max="150" value="150"
+                        step="5">
+                    <div class="price-values-box">
+                        <span>Price: $10</span>
+                        <span id="priceMaxLabel" class="fw-semibold">$150</span>
+                    </div>
+                    <button id="applyPriceFilterBtn" class="price-filter-apply-btn" type="button">Filter</button>
+                </div>
+            </div>
+
+            <!-- Product Categories -->
+            <div class="filter-widget">
+                <h6 class="filter-widget-title">Product Categories</h6>
+                <ul class="category-filter-list">
+                    <li class="category-filter-item active" data-category="all">
+                        <span>All Products</span>
+                        <span class="count">(18)</span>
+                    </li>
+                    <li class="category-filter-item" data-category="accessories">
+                        <span>Accessories</span>
+                        <span class="count">(3)</span>
+                    </li>
+                    <li class="category-filter-item" data-category="mens-jeans">
+                        <span>Men's Jeans</span>
+                        <span class="count">(4)</span>
+                    </li>
+                    <li class="category-filter-item" data-category="mens-shoes">
+                        <span>Men's Shoes</span>
+                        <span class="count">(4)</span>
+                    </li>
+                    <li class="category-filter-item" data-category="purses-and-handbags">
+                        <span>Purses And Handbags</span>
+                        <span class="count">(3)</span>
+                    </li>
+                    <li class="category-filter-item" data-category="womens-jeans">
+                        <span>Women's Jeans</span>
+                        <span class="count">(2)</span>
+                    </li>
+                    <li class="category-filter-item" data-category="womens-shirts">
+                        <span>Women's Shirts</span>
+                        <span class="count">(1)</span>
+                    </li>
+                    <li class="category-filter-item" data-category="womens-shoes">
+                        <span>Women's Shoes</span>
+                        <span class="count">(1)</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Filter by Color -->
+            <div class="filter-widget">
+                <h6 class="filter-widget-title">Filter by Color</h6>
+                <div class="color-filter-grid">
+                    <button class="color-chip" data-color="aqua" type="button">
+                        <span class="color-dot aqua"></span> Aqua
+                    </button>
+                    <button class="color-chip" data-color="black" type="button">
+                        <span class="color-dot black"></span> Black
+                    </button>
+                    <button class="color-chip" data-color="blue" type="button">
+                        <span class="color-dot blue"></span> Blue
+                    </button>
+                    <button class="color-chip" data-color="brown" type="button">
+                        <span class="color-dot brown"></span> Brown
+                    </button>
+                    <button class="color-chip" data-color="dark-green" type="button">
+                        <span class="color-dot dark-green"></span> Dark Green
+                    </button>
+                    <button class="color-chip" data-color="gray" type="button">
+                        <span class="color-dot gray"></span> Gray
+                    </button>
+                    <button class="color-chip" data-color="green" type="button">
+                        <span class="color-dot green"></span> Green
+                    </button>
+                    <button class="color-chip" data-color="pink" type="button">
+                        <span class="color-dot pink"></span> Pink
+                    </button>
+                    <button class="color-chip" data-color="purple" type="button">
+                        <span class="color-dot purple"></span> Purple
+                    </button>
+                    <button class="color-chip" data-color="red" type="button">
+                        <span class="color-dot red"></span> Red
+                    </button>
+                    <button class="color-chip" data-color="white" type="button">
+                        <span class="color-dot white"></span> White
+                    </button>
+                    <button class="color-chip" data-color="yellow" type="button">
+                        <span class="color-dot yellow"></span> Yellow
+                    </button>
+                </div>
+            </div>
+
+            <!-- Reset Filters -->
+            <div>
+                <button id="resetFiltersBtn" class="reset-filter-btn" type="button">Reset All Filters</button>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Quick View Modal -->
+    <div id="quickViewBackdrop" class="quickview-modal-backdrop">
+        <div class="quickview-modal-card">
+            <button id="quickViewCloseBtn" class="quickview-close-btn" type="button">&times;</button>
+            <div class="row g-0">
+                <div class="col-md-6">
+                    <img id="qvImg" src="" alt="Product Image" class="quickview-img">
+                </div>
+                <div class="col-md-6">
+                    <div class="quickview-details">
+                        <span id="qvCategory" class="quickview-category"></span>
+                        <h3 id="qvTitle" class="quickview-title"></h3>
+                        <div id="qvPrice" class="quickview-price"></div>
+                        <p class="quickview-desc">Nam nec tellus a odio tincidunt auctor a ornare odio. Sed non mauris
+                            vitae erat consequat auctor eu in elit. Class aptent taciti sociosqu ad litora torquent per
+                            conubia nostra, per inceptos himenaeos.</p>
+                        <div class="quickview-qty-cart">
+                            <input type="number" class="quickview-qty-input" value="1" min="1" max="20"
+                                aria-label="Quantity">
+                            <button id="qvAddToCartBtn" class="quickview-add-btn" type="button">Add to cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer - Rendered by main.js -->
+    <footer class="site-footer"></footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="main.js"></script>
+    <script src="shop.js"></script>
+</body>
+
+</html>

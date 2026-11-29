@@ -1,0 +1,142 @@
+.lookbook-hero {
+    background-image: url('image/lookbook-banner.jpg');
+   
+    background-size: cover;
+    background-position: center bottom;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+
+.lookbook-hero-title {
+    font-weight: 200;
+    font-size: 4.5rem;
+    letter-spacing: -2px;
+    margin-top: -3rem;
+}
+
+.lookbook-hero-desc {
+    max-width: 650px;
+    font-weight: 400;
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+/* Lookbook Cards */
+.lookbook-cards-section {
+    padding-top: 1.9rem;
+    padding-bottom: 2rem;
+}
+
+.lookbook-card {
+    min-height: 510px;
+    max-width: 540px;
+    margin: 10px auto;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition: transform 0.3s ease;
+}
+
+.lookbook-card.men-card {
+    background-image: url('image/men-collection.jpg');
+    margin-left: auto;
+    margin-right: 5px !important;
+}
+
+.lookbook-card.men-card .overlay {
+    background: linear-gradient(135deg, rgba(35, 75, 140, 0.8) 0%, rgba(200, 60, 95, 0.85) 100%);
+    border-radius: inherit;
+}
+
+.lookbook-card.women-card {
+    background-image: url('image/women-collection-1.jpg');
+    margin-left: 5px  !important;
+    margin-right: auto;
+}
+
+.lookbook-card.women-card .overlay {
+    background: linear-gradient(135deg, rgba(135, 95, 70, 0.85) 0%, rgba(220, 105, 80, 0.85) 100%);
+    border-radius: inherit;
+}
+
+.lookbook-card:hover {
+    transform: translateY(-5px);
+}
+
+.lookbook-card .content-wrapper h2 {
+    font-size: 2.5rem;
+    font-weight: 400 !important;
+    margin-bottom: 15px;
+    line-height: 2;
+}
+
+.lookbook-card .content-wrapper p {
+    font-size: 1rem;
+    line-height: 1.6;
+    max-width: 400px;
+    margin-bottom: 25px !important;
+}
+
+.lookbook-card.blazer-card .content-wrapper p {
+    max-width: 600px;
+}
+
+.lookbook-card.women-fashion-card .content-wrapper h2 {
+    max-width: 300px;
+    margin: 0 auto;
+    line-height: 1.2;
+}
+
+.lookbook-card .btn {
+    border-radius: 4px !important;
+    font-size: 15px !important;
+    padding: 15px 30px !important;
+    color: #333 !important;
+    letter-spacing: 1.5px;
+    font-weight: 600;
+    margin-bottom: -25px;
+}
+
+.lookbook-card .btn:hover {
+    background-color: #f8f9fa !important;
+    color: #000 !important;
+}
+
+.lookbook-card.blazer-card {
+    background-image: url('image/blazers.jpg');
+    max-width: 1140px;
+    margin-top: 1px !important;
+}
+
+.lookbook-card.blazer-card .overlay {
+    background: linear-gradient(180deg, rgba(30, 30, 45, 0.7) 0%, rgba(180, 55, 65, 0.85) 100%);
+    border-radius: inherit;
+}
+
+.lookbook-card.women-fashion-card {
+
+    background-image: url('image/testimonial1.jpg');
+    margin-left: auto;
+    margin-right: 0px;
+    
+}
+
+.lookbook-card.women-fashion-card .overlay {
+    background: linear-gradient(135deg, rgba(60, 65, 80, 0.8) 0%, rgba(220, 100, 100, 0.85) 100%);
+    border-radius: inherit;
+
+}
+
+.lookbook-card.fall-winter-card {
+    background-image: url('image/testimonial2.jpg');
+    margin-left: -2px !important;
+    margin-right: auto;
+     min-height: 510px;
+    max-width: 540px;
+    
+}
+
+.lookbook-card.fall-winter-card .overlay {
+    background: linear-gradient(135deg, rgba(70, 75, 80, 0.8) 0%, rgba(190, 80, 80, 0.85) 100%);
+    border-radius: inherit;
+}

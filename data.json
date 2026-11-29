@@ -1,0 +1,371 @@
+{
+  "site": {
+    "name": "Brandstore Pro",
+    "logo": {
+      "white": "image/logo-white.png",
+      "black": "image/logo-black.png"
+    },
+    "copyright": "Copyright © 2026 Brandstore Pro",
+    "powered": "Powered by Brandstore Pro"
+  },
+  "nav": [
+    { "label": "HOME", "href": "index.html" },
+    { "label": "SHOP", "href": "shop.html" },
+    { "label": "LOOKBOOK", "href": "lookbook.html" },
+    { "label": "ABOUT US", "href": "about.html" },
+    { "label": "CONTACT US", "href": "contact.html" }
+  ],
+  "footer": {
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.",
+    "columns": [
+      {
+        "title": "Shop Collections",
+        "links": [
+          { "label": "Men's Jeans", "href": "shop.html" },
+          { "label": "Women's Tops", "href": "shop.html" },
+          { "label": "Hoodies", "href": "shop.html" },
+          { "label": "Jackets", "href": "shop.html" },
+          { "label": "Shoes", "href": "shop.html" }
+        ]
+      },
+      {
+        "title": "Latest Collection",
+        "links": [
+          { "label": "Bags", "href": "shop.html" },
+          { "label": "Accessories", "href": "shop.html" },
+          { "label": "Shorts", "href": "shop.html" },
+          { "label": "Wallets", "href": "shop.html" },
+          { "label": "Sunglasses", "href": "shop.html" }
+        ]
+      },
+      {
+        "title": "Popular Collection",
+        "links": [
+          { "label": "Women's Shorts", "href": "shop.html" },
+          { "label": "Belts", "href": "shop.html" },
+          { "label": "Watches", "href": "shop.html" },
+          { "label": "Women's Jeans", "href": "shop.html" },
+          { "label": "Formal Shoes", "href": "shop.html" }
+        ]
+      },
+      {
+        "title": "Quick Links",
+        "links": [
+          { "label": "Home", "href": "index.html" },
+          { "label": "Shop", "href": "shop.html" },
+          { "label": "Lookbook", "href": "lookbook.html" },
+          { "label": "About Us", "href": "about.html" },
+          { "label": "Contact Us", "href": "contact.html" }
+        ]
+      }
+    ],
+    "social": [
+      { "icon": "fa-facebook", "label": "Facebook", "href": "#" },
+      { "icon": "fa-twitter", "label": "Twitter", "href": "#" },
+      { "icon": "fa-youtube", "label": "YouTube", "href": "#" },
+      { "icon": "fa-instagram", "label": "Instagram", "href": "#" }
+    ]
+  },
+  "hero": {
+    "index": {
+      "subtitle": "Summer Collection",
+      "title1": "Introducing New",
+      "title2": "Arrivals",
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus luctus nec ullamcorper mattis, pulvinar dapibus leo.",
+      "btnText": "VIEW COLLECTION",
+      "btnHref": "shop.html"
+    }
+  },
+  "offer": {
+    "discount": "25% OFF",
+    "subtitle": "On All orders above $299!",
+    "description": "Lorem ipsum dolor sit amet, consectetur, sed do eiusmod tempor incididunt labore dolore.",
+    "btnText": "GRAB THIS OFFER",
+    "btnHref": "shop.html",
+    "image": "image/smiling-girl.png"
+  },
+  "quote": {
+    "text": "Proident earum, luctus autem, class impedit nostrud pariatur, perferendis eiusmod minima perferendis, itaque recusandae eligendi facilisis.",
+    "author": "Mark Fosters"
+  },
+  "features": [
+    { "icon": "box", "title": "Express Delivery" },
+    { "icon": "tracking", "title": "Order Tracking" },
+    { "icon": "discount", "title": "Regular Discounts" }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "title": "Anchor Bracelet",
+      "category": "accessories",
+      "categoryLabel": "Accessories",
+      "image": "image/product-accessory2-300x300.jpg",
+      "price": 10.00,
+      "oldPrice": 12.00,
+      "sale": true,
+      "rating": 5,
+      "colors": ["black", "gray"]
+    },
+    {
+      "id": 2,
+      "title": "Basic Blue Jeans",
+      "category": "womens-jeans",
+      "categoryLabel": "Women's Jeans",
+      "image": "image/product-w-jeans2-300x300.jpg",
+      "price": 30.00,
+      "oldPrice": 34.00,
+      "sale": true,
+      "rating": 4,
+      "colors": ["blue"]
+    },
+    {
+      "id": 3,
+      "title": "Black Over-the-shoulder Handbag",
+      "category": "purses-and-handbags",
+      "categoryLabel": "Purses And Handbags",
+      "image": "image/product-bag2-300x300.jpg",
+      "price": 75.00,
+      "oldPrice": null,
+      "sale": false,
+      "rating": 5,
+      "colors": ["black"]
+    },
+    {
+      "id": 4,
+      "title": "Blue Denim Shorts",
+      "category": "womens-jeans",
+      "categoryLabel": "Women's Jeans",
+      "image": "image/product-w-jeans1-300x300.jpg",
+      "price": 35.00,
+      "oldPrice": 45.00,
+      "sale": true,
+      "rating": 4,
+      "colors": ["blue"]
+    },
+    {
+      "id": 5,
+      "title": "Boho Bangle Bracelet",
+      "category": "accessories",
+      "categoryLabel": "Accessories",
+      "image": "image/product-accessory1-300x300.jpg",
+      "price": 25.00,
+      "oldPrice": null,
+      "sale": false,
+      "rating": 4,
+      "colors": ["brown", "yellow"]
+    },
+    {
+      "id": 6,
+      "title": "Buddha Bracelet",
+      "category": "accessories",
+      "categoryLabel": "Accessories",
+      "image": "image/product-accessory3-300x300.jpg",
+      "price": 10.00,
+      "oldPrice": 12.00,
+      "sale": true,
+      "rating": 5,
+      "colors": ["black", "gray"]
+    },
+    {
+      "id": 7,
+      "title": "Dark Brown Jeans",
+      "category": "mens-jeans",
+      "categoryLabel": "Men's Jeans",
+      "image": "image/product-m-jeans1-300x300.jpg",
+      "price": 145.00,
+      "oldPrice": null,
+      "sale": false,
+      "rating": 5,
+      "colors": ["brown"]
+    },
+    {
+      "id": 8,
+      "title": "Dark Grey Jeans",
+      "category": "mens-jeans",
+      "categoryLabel": "Men's Jeans",
+      "image": "image/product-m-jeans4-300x300.jpg",
+      "price": 100.00,
+      "oldPrice": null,
+      "sale": false,
+      "rating": 4,
+      "colors": ["gray", "black"]
+    },
+    {
+      "id": 9,
+      "title": "Denim Blue Jeans",
+      "category": "mens-jeans",
+      "categoryLabel": "Men's Jeans",
+      "image": "image/product-m-jeans2-300x300.jpg",
+      "price": 100.00,
+      "oldPrice": null,
+      "sale": false,
+      "rating": 4,
+      "colors": ["blue"]
+    },
+    {
+      "id": 10,
+      "title": "DNK Black Blue Sport Shoes",
+      "category": "mens-shoes",
+      "categoryLabel": "Men's Shoes",
+      "image": "image/sports-shoe5-300x300.jpg",
+      "price": 32.00,
+      "oldPrice": 35.00,
+      "sale": true,
+      "rating": 5,
+      "colors": ["black", "blue"]
+    },
+    {
+      "id": 11,
+      "title": "DNK Blue Shoes",
+      "category": "womens-shoes",
+      "categoryLabel": "Women's Shoes",
+      "image": "image/sports-shoe4-300x300.jpg",
+      "price": 45.00,
+      "oldPrice": null,
+      "sale": false,
+      "rating": 4,
+      "colors": ["blue"]
+    },
+    {
+      "id": 12,
+      "title": "DNK Blue Sport Shoes",
+      "category": "mens-shoes",
+      "categoryLabel": "Men's Shoes",
+      "image": "image/sports-shoe1-300x300.jpg",
+      "price": 86.00,
+      "oldPrice": null,
+      "sale": false,
+      "rating": 4,
+      "colors": ["blue"]
+    },
+    {
+      "id": 13,
+      "title": "DNK Red Sport Shoes",
+      "category": "mens-shoes",
+      "categoryLabel": "Men's Shoes",
+      "image": "image/sports-shoe2-300x300.jpg",
+      "price": 32.00,
+      "oldPrice": 35.00,
+      "sale": true,
+      "rating": 4,
+      "colors": ["red"]
+    },
+    {
+      "id": 14,
+      "title": "DNK White Sport Shoes",
+      "category": "mens-shoes",
+      "categoryLabel": "Men's Shoes",
+      "image": "image/sports-shoe3-300x300.jpg",
+      "price": 55.00,
+      "oldPrice": null,
+      "sale": false,
+      "rating": 4,
+      "colors": ["white"]
+    },
+    {
+      "id": 15,
+      "title": "Light Blue Jeans",
+      "category": "mens-jeans",
+      "categoryLabel": "Men's Jeans",
+      "image": "image/product-m-jeans3-300x300.jpg",
+      "price": 90.00,
+      "oldPrice": null,
+      "sale": false,
+      "rating": 4,
+      "colors": ["blue"]
+    },
+    {
+      "id": 16,
+      "title": "Leather Handbag",
+      "category": "purses-and-handbags",
+      "categoryLabel": "Purses And Handbags",
+      "image": "image/product-bag1-300x300.jpg",
+      "price": 95.00,
+      "oldPrice": null,
+      "sale": false,
+      "rating": 5,
+      "colors": ["brown"]
+    },
+    {
+      "id": 17,
+      "title": "Stylish Handbag",
+      "category": "purses-and-handbags",
+      "categoryLabel": "Purses And Handbags",
+      "image": "image/product-bag4-300x300.jpg",
+      "price": 65.00,
+      "oldPrice": null,
+      "sale": false,
+      "rating": 4,
+      "colors": ["black"]
+    },
+    {
+      "id": 18,
+      "title": "Classic T-Shirt",
+      "category": "womens-shirts",
+      "categoryLabel": "Women's Shirts",
+      "image": "image/tshirt1-300x300.jpg",
+      "price": 28.00,
+      "oldPrice": null,
+      "sale": false,
+      "rating": 4,
+      "colors": ["white"]
+    }
+  ],
+  "featuredProductIds": [10, 7, 13, 4, 2, 6, 1, 3],
+  "testimonials": [
+    { "name": "Stella Jones", "role": "Super Model", "image": "image/testimonial1.jpg" },
+    { "name": "Carlos Hughes", "role": "Student", "image": "image/testimonial4.jpg" },
+    { "name": "Chloe Newts", "role": "Student", "image": "image/testimonial5.jpg" },
+    { "name": "Mark Adams", "role": "Entrepreneur", "image": "image/testimonial6.jpg" },
+    { "name": "Brianna Stark", "role": "Fashion Designer", "image": "image/testimonial2.jpg" },
+    { "name": "James Hobbs", "role": "Businessman", "image": "image/testimonial3.jpg" }
+  ],
+  "lookbookCards": [
+    {
+      "title": "Winter For Men",
+      "description": "Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Mauris in erat justo.",
+      "cssClass": "men-card",
+      "colClass": "col-md-6"
+    },
+    {
+      "title": "Summer For Women",
+      "description": "Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Mauris in erat justo.",
+      "cssClass": "women-card",
+      "colClass": "col-md-6"
+    },
+    {
+      "title": "Blazer Collection",
+      "description": "Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.",
+      "cssClass": "blazer-card",
+      "colClass": "col-12"
+    },
+    {
+      "title": "Women's Fashion Trends",
+      "description": "Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Mauris in erat justo.",
+      "cssClass": "women-fashion-card",
+      "colClass": "col-md-6 mt-4"
+    },
+    {
+      "title": "Fall-Winter for women",
+      "description": "Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Mauris in erat justo.",
+      "cssClass": "fall-winter-card",
+      "colClass": "col-md-6 mt-4"
+    }
+  ],
+  "contactSidebar": {
+    "quickLinks": [
+      { "label": "Home", "href": "index.html" },
+      { "label": "Shop", "href": "shop.html" },
+      { "label": "Lookbook", "href": "lookbook.html" },
+      { "label": "About Us", "href": "about.html" },
+      { "label": "Contact Us", "href": "contact.html" }
+    ],
+    "latestCollections": [
+      { "label": "Women's Shorts", "href": "shop.html" },
+      { "label": "Belts", "href": "shop.html" },
+      { "label": "Watches", "href": "shop.html" },
+      { "label": "Women's Jeans", "href": "shop.html" },
+      { "label": "Formal Shoes", "href": "shop.html" }
+    ]
+  }
+}
